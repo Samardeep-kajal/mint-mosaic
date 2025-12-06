@@ -1,0 +1,31 @@
+{
+  "orientation": "portrait",
+  "icon": "./assets/icon.png",
+  "userInterfaceStyle": "automatic",
+  "scheme": "personalfin",
+  "splash": {
+    "image": "./assets/splash-icon.png",
+    "resizeMode": "contain",
+    "backgroundColor": "#6366F1"
+  },
+  "assetBundlePatterns": ["**/*"],
+  "updates": {
+    "fallbackToCacheTimeout": 0
+  },
+  "ios": {
+    "supportsTablet": true,
+    "bundleIdentifier": "com.personalfin.app"
+  },
+  "android": {
+    "adaptiveIcon": {
+      "foregroundImage": "./assets/adaptive-icon.png",
+      "backgroundColor": "#6366F1"
+    },
+    "package": "com.personalfin.app"
+  },
+  "web": {
+    "favicon": "./assets/favicon.png",
+    "bundler": "metro"
+  },
+  "plugins": ["expo-router"]
+}
